@@ -1,0 +1,220 @@
+.map-area-container {
+  position: relative;
+  flex: 1;
+  background: #e5e7eb;
+  overflow: hidden;
+}
+
+.leaflet-map-view {
+  width: 100%;
+  height: 100%;
+}
+
+/* Left Top Map Tools */
+.map-left-controls {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  display: flex;
+  gap: 8px;
+  background: white;
+  padding: 6px;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+}
+
+.map-tool-btn {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s;
+}
+
+.map-tool-btn:hover {
+  background-color: #f5f5f5;
+}
+
+.map-tool-btn.active-tool {
+  background-color: #2563eb;
+  border-color: #2563eb;
+  filter: grayscale(1) brightness(2);
+}
+
+/* Right-Bottom Events Overlay */
+.map-events-overlay {
+  position: absolute;
+  right: 14px;
+  bottom: 70px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 1000;
+}
+
+.map-event-card {
+  background: white;
+  border-left: 4px solid #ef4444;
+  border-radius: 8px;
+  padding: 12px;
+  width: 260px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  position: relative;
+}
+
+.event-close-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: none;
+  border: none;
+  font-size: 14px;
+  color: #ccc;
+  cursor: pointer;
+}
+
+.event-close-btn:hover {
+  color: #999;
+}
+
+.event-icon {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.event-content {
+  margin-bottom: 4px;
+}
+
+.event-type {
+  font-size: 11px;
+  font-weight: 700;
+  color: #ef4444;
+  letter-spacing: 0.3px;
+  margin-bottom: 2px;
+}
+
+.event-vehicle {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 2px;
+}
+
+.event-detail {
+  font-size: 12px;
+  color: #666;
+}
+
+.event-time {
+  font-size: 11px;
+  color: #999;
+  font-style: italic;
+}
+
+/* Zoom Controls */
+.map-zoom-controls {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  z-index: 1000;
+}
+
+.zoom-control-btn {
+  width: 38px;
+  height: 38px;
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 4px;
+  font-size: 17px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.zoom-control-btn:hover {
+  background-color: #f5f5f5;
+  transform: scale(1.05);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+}
+
+.zoom-control-btn:active {
+  transform: scale(0.95);
+}
+
+/* Custom Markers */
+.custom-vehicle-marker,
+.custom-port-marker {
+  background: transparent !important;
+  border: none !important;
+}
+
+.vehicle-marker-pin {
+  width: 36px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.port-marker-circle {
+  width: 34px;
+  height: 34px;
+  background: #2563eb;
+  border: 3px solid white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+  font-size: 13px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}
+
+/* Popup Customization */
+.vehicle-popup {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 4px 0;
+}
+
+.vehicle-popup strong {
+  color: #2563eb;
+  font-size: 13px;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.leaflet-popup-content {
+  margin: 10px 12px;
+}
+
+.leaflet-popup-tip {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.leaflet-control-attribution {
+  font-size: 9px;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 2px 6px;
+}

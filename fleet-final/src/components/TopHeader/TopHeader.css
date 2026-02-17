@@ -1,0 +1,537 @@
+/* MAIN HEADER */
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background-color: white;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 6px 14px;
+  height: 52px;
+  transition: background-color 0.3s ease;
+}
+
+/* LEFT SIDE */
+.header-left-section {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+/* LOGO */
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.logo-icon {
+  font-size: 20px;
+  color: #2563eb;
+}
+
+.brand-name {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.brand-alpha {
+  color: black;
+}
+
+.brand-traccia {
+  color: #2563eb;
+}
+
+/* NAVIGATION */
+.header-navigation {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.nav-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 3px 5px;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.nav-button:hover {
+  background: #f5f5f5;
+}
+
+.nav-icon {
+  font-size: 15px;
+}
+
+.nav-text {
+  font-size: 8px;
+  font-weight: 600;
+  color: #666;
+}
+
+/* RIGHT SIDE */
+.header-right-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  flex: 0 0 auto;
+}
+
+/* RIGHT BUTTONS */
+.header-icon-btn {
+  background: none;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 5px 8px;
+  border-radius: 4px;
+  color: #666;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  transition: background 0.2s ease, color 0.2s ease;
+  position: relative;
+}
+
+.header-icon-btn:hover {
+  background: #f5f5f5;
+}
+
+/* Active state for Hybrid button */
+.header-icon-btn.active {
+  background: #e0f2fe;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* Notification Button */
+.notification-btn {
+  position: relative;
+}
+
+
+.notification-badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: #ef4444;
+  color: white;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 2px 5px;
+  border-radius: 10px;
+  min-width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+/* USER */
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-left: 10px;
+  border-left: 1px solid #e0e0e0;
+  cursor: pointer;
+  padding: 4px 10px;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.user-profile:hover {
+  background: #f5f5f5;
+}
+
+.user-icon {
+  font-size: 16px;
+}
+
+.user-email {
+  font-size: 12px;
+  color: #666;
+}
+
+/* LOGOUT */
+.logout-btn {
+  background: none;
+  border: 1px solid #e0e0e0;
+  font-size: 12px;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.2s ease;
+}
+
+.logout-btn:hover {
+  background: #fee;
+  border-color: #ef4444;
+  color: #ef4444;
+}
+
+/* ========================================
+   DARK MODE - HEADER
+======================================== */
+
+body.dark-mode .top-header {
+  background-color: #1f2937;
+  border-bottom: 1px solid #374151;
+}
+
+body.dark-mode .brand-alpha {
+  color: white;
+}
+
+body.dark-mode .logo-icon {
+  color: #60a5fa;
+}
+
+body.dark-mode .brand-traccia {
+  color: #60a5fa;
+}
+
+body.dark-mode .nav-button:hover {
+  background: #374151;
+}
+
+body.dark-mode .nav-icon {
+  color: #9ca3af;
+}
+
+body.dark-mode .nav-text {
+  color: #9ca3af;
+}
+
+body.dark-mode .header-icon-btn {
+  color: #9ca3af;
+}
+
+body.dark-mode .header-icon-btn:hover {
+  background: #374151;
+}
+
+body.dark-mode .header-icon-btn.active {
+  background: #1e3a8a;
+  color: #60a5fa;
+}
+
+body.dark-mode .user-profile {
+  border-left: 1px solid #374151;
+}
+
+body.dark-mode .user-profile:hover {
+  background: #374151;
+}
+
+body.dark-mode .user-icon {
+  color: #9ca3af;
+}
+
+body.dark-mode .user-email {
+  color: #9ca3af;
+}
+
+body.dark-mode .logout-btn {
+  border-color: #374151;
+  color: #9ca3af;
+}
+
+body.dark-mode .logout-btn:hover {
+  background: #7f1d1d;
+  border-color: #ef4444;
+  color: #ef4444;
+}
+
+body.dark-mode .notification-badge {
+  border-color: #1f2937;
+}
+
+/* ========================================
+   GLOBAL DARK MODE - COMPLETE WEBSITE
+======================================== */
+
+/* Body & HTML */
+body.dark-mode,
+body.dark-mode html {
+  background-color: #111827 !important;
+  color: #f3f4f6 !important;
+}
+
+/* Main Containers */
+body.dark-mode .app-container,
+body.dark-mode .app-main-layout,
+body.dark-mode .app-center-content,
+body.dark-mode main,
+body.dark-mode section,
+body.dark-mode article,
+body.dark-mode div:not(.leaflet-container):not(.leaflet-pane):not(.leaflet-tile-pane) {
+  background-color: #111827 !important;
+}
+
+/* Sidebar - Complete Dark */
+body.dark-mode aside,
+body.dark-mode .left-sidebar,
+body.dark-mode .sidebar,
+body.dark-mode .sidebar-tab-navigation,
+body.dark-mode .search-section,
+body.dark-mode .filter-section,
+body.dark-mode .master-selection-header,
+body.dark-mode .vehicle-list-container {
+  background-color: #1f2937 !important;
+  border-color: #374151 !important;
+}
+
+/* Sidebar Tabs */
+body.dark-mode .sidebar-tab {
+  background-color: transparent !important;
+  color: #9ca3af !important;
+  border-color: transparent !important;
+}
+
+body.dark-mode .sidebar-tab:hover {
+  background-color: #374151 !important;
+}
+
+body.dark-mode .sidebar-tab.active-tab {
+  background-color: #374151 !important;
+  color: #60a5fa !important;
+  border-bottom-color: #60a5fa !important;
+}
+
+/* Input Fields */
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select,
+body.dark-mode .search-input {
+  background-color: #374151 !important;
+  border-color: #4b5563 !important;
+  color: #f3f4f6 !important;
+}
+
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder {
+  color: #6b7280 !important;
+}
+
+/* Buttons */
+body.dark-mode button:not(.top-header button):not(.nav-button):not(.header-icon-btn):not(.logout-btn) {
+  background-color: #374151 !important;
+  color: #f3f4f6 !important;
+  border-color: #4b5563 !important;
+}
+
+body.dark-mode button:not(.top-header button):hover {
+  background-color: #4b5563 !important;
+}
+
+body.dark-mode .action-icon-btn {
+  background-color: #374151 !important;
+  color: #9ca3af !important;
+}
+
+body.dark-mode .filter-button {
+  background-color: #374151 !important;
+  color: #9ca3af !important;
+}
+
+body.dark-mode .filter-button.active-filter {
+  background-color: #1e40af !important;
+  color: #60a5fa !important;
+}
+
+/* Vehicle Items */
+body.dark-mode .vehicle-item {
+  background-color: #374151 !important;
+  border-color: #4b5563 !important;
+}
+
+body.dark-mode .vehicle-item:hover {
+  background-color: #4b5563 !important;
+}
+
+body.dark-mode .vehicle-item.vehicle-selected {
+  background-color: #1e40af !important;
+  border-color: #60a5fa !important;
+}
+
+body.dark-mode .vehicle-name-text,
+body.dark-mode .vehicle-info-row,
+body.dark-mode .vehicle-meta-row {
+  color: #f3f4f6 !important;
+}
+
+/* Bottom Panel */
+body.dark-mode .bottom-panel-container,
+body.dark-mode .panel-tab-header,
+body.dark-mode .panel-content-area {
+  background-color: #1f2937 !important;
+  border-color: #374151 !important;
+}
+
+body.dark-mode .panel-tab-btn {
+  background-color: transparent !important;
+  color: #9ca3af !important;
+}
+
+body.dark-mode .panel-tab-btn:hover {
+  background-color: #374151 !important;
+}
+
+body.dark-mode .panel-tab-btn.active-panel-tab {
+  background-color: #1e40af !important;
+  color: #60a5fa !important;
+  border-bottom-color: #60a5fa !important;
+}
+
+body.dark-mode .data-field-item {
+  background-color: #374151 !important;
+  border-color: #4b5563 !important;
+}
+
+body.dark-mode .data-field-item:hover {
+  background-color: #4b5563 !important;
+}
+
+body.dark-mode .field-label,
+body.dark-mode .field-value {
+  color: #f3f4f6 !important;
+}
+
+body.dark-mode .panel-close-btn {
+  color: #9ca3af !important;
+}
+
+body.dark-mode .panel-close-btn:hover {
+  color: #f3f4f6 !important;
+}
+
+/* Engine Status */
+body.dark-mode .engine-status {
+  color: #9ca3af !important;
+}
+
+body.dark-mode .engine-status.engine-on {
+  color: #10b981 !important;
+}
+
+/* Map Area - Dark Overlay */
+body.dark-mode .leaflet-container {
+  background-color: #1f2937 !important;
+  filter: brightness(0.7) contrast(1.1) !important;
+}
+
+body.dark-mode .leaflet-tile {
+  filter: brightness(0.6) contrast(1.2) saturate(0.8) !important;
+}
+
+body.dark-mode .leaflet-control {
+  background-color: #374151 !important;
+  border-color: #4b5563 !important;
+}
+
+body.dark-mode .leaflet-control a {
+  background-color: #374151 !important;
+  color: #f3f4f6 !important;
+}
+
+body.dark-mode .leaflet-control a:hover {
+  background-color: #4b5563 !important;
+}
+
+body.dark-mode .leaflet-popup-content-wrapper {
+  background-color: #1f2937 !important;
+  color: #f3f4f6 !important;
+}
+
+/* Notification Overlay on Map */
+body.dark-mode .notification-overlay,
+body.dark-mode .alert-box {
+  background-color: #1f2937 !important;
+  border-color: #374151 !important;
+  color: #f3f4f6 !important;
+}
+
+/* Text Colors */
+body.dark-mode span:not(.brand-alpha):not(.brand-traccia):not(.nav-text),
+body.dark-mode p,
+body.dark-mode label,
+body.dark-mode h1, body.dark-mode h2, body.dark-mode h3,
+body.dark-mode h4, body.dark-mode h5, body.dark-mode h6 {
+  color: #f3f4f6 !important;
+}
+
+/* Borders */
+body.dark-mode hr,
+body.dark-mode .divider {
+  border-color: #374151 !important;
+}
+
+/* Scrollbar */
+body.dark-mode ::-webkit-scrollbar {
+  background-color: #1f2937 !important;
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb {
+  background-color: #4b5563 !important;
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb:hover {
+  background-color: #6b7280 !important;
+}
+
+/* Selection Text */
+body.dark-mode .selection-text,
+body.dark-mode .master-selection-header span {
+  color: #9ca3af !important;
+}
+
+/* Icons - Keep Original Colors But Slightly Muted */
+body.dark-mode .field-icon {
+  opacity: 0.9;
+}
+
+/* Status Indicators - Keep Their Colors */
+body.dark-mode .status-dot[style*="green"],
+body.dark-mode .battery-indicator[style*="green"],
+body.dark-mode .connection-status[style*="green"] {
+  filter: brightness(1.2) !important;
+}
+
+body.dark-mode .status-dot[style*="red"],
+body.dark-mode .battery-indicator[style*="red"] {
+  filter: brightness(1.1) !important;
+}
+
+/* Map Controls on Left */
+body.dark-mode .map-controls {
+  background-color: #374151 !important;
+  border-color: #4b5563 !important;
+}
+
+body.dark-mode .map-control-btn {
+  background-color: #374151 !important;
+  color: #9ca3af !important;
+}
+
+body.dark-mode .map-control-btn:hover {
+  background-color: #4b5563 !important;
+}

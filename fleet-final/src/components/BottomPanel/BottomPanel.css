@@ -1,0 +1,176 @@
+.bottom-panel-container {
+  background-color: white;
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  height: 190px;
+  flex-shrink: 0;
+}
+
+/* Header */
+.panel-tab-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f5f5f5;
+  padding: 0 10px;
+  border-bottom: 1px solid #e0e0e0;
+  flex-shrink: 0;
+  height: 38px;
+}
+
+.panel-tabs {
+  display: flex;
+  gap: 2px;
+}
+
+.panel-tab-btn {
+  padding: 9px 18px;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.panel-tab-btn:hover {
+  color: #1a1a1a;
+}
+
+.panel-tab-btn.active-panel-tab {
+  color: #2563eb;
+  border-bottom-color: #2563eb;
+  background-color: white;
+}
+
+.panel-status-section {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.engine-status {
+  font-size: 10.5px;
+  font-weight: 600;
+}
+
+.engine-status.engine-on {
+  color: #10b981;
+}
+
+.engine-status.engine-off {
+  color: #9ca3af;
+}
+
+.panel-close-btn {
+  background: none;
+  border: none;
+  font-size: 15px;
+  color: #999;
+  cursor: pointer;
+  padding: 3px 7px;
+}
+
+.panel-close-btn:hover {
+  color: #666;
+}
+
+/* Content Area */
+.panel-content-area {
+  flex: 1;
+  overflow: hidden;
+  padding: 10px;
+}
+
+/* Grid Layout */
+.data-grid-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 10px;
+}
+
+/* Data Card */
+.data-field-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 11px;
+  background-color: #fafafa;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.data-field-item:hover {
+  background-color: #f1f5ff;
+  border-color: #2563eb33;
+}
+
+/* Icons Professional */
+.field-icon {
+  font-size: 15px;
+  color: #2563eb;
+  min-width: 18px;
+}
+
+/* Labels */
+.field-label {
+  font-size: 9.5px;
+  font-weight: 600;
+  color: #6b7280;
+  letter-spacing: 0.2px;
+  flex-shrink: 0;
+}
+
+/* Values */
+.field-value {
+  font-size: 11px;
+  font-weight: 500;
+  color: #111827;
+  margin-left: auto;
+}
+
+.field-value.value-success {
+  color: #10b981;
+  font-weight: 600;
+}
+
+/* Empty Panels */
+.empty-panel-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+/* Footer */
+.panel-footer-section {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 7px 10px;
+  background-color: #fafafa;
+  border-top: 1px solid #e0e0e0;
+  font-size: 10.5px;
+  color: #6b7280;
+  flex-shrink: 0;
+}
+
+.footer-system-status {
+  color: #10b981;
+  font-weight: 600;
+}
+
+.footer-version {
+  margin-left: auto;
+}
+
+/* REMOVE SCROLLBAR COMPLETELY */
+.panel-content-area::-webkit-scrollbar {
+  display: none;
+}
